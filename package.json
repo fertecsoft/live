@@ -1,0 +1,13 @@
+{
+  "name": "livekit-token-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "livekit-test.js",
+  "scripts": {
+    "start": "node livekit-test.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "livekit-server-sdk": "^1.6.3"
+  }
+}
